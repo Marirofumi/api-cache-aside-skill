@@ -1,0 +1,4 @@
+interface:
+  display_name: "省 API 调用方法"
+  short_description: "设计按需、每日、共享缓存，安全降低外部 API 调用量"
+  default_prompt: "使用 $api-cache-aside 为这个外部 API 设计按需共享缓存和可验证的重试策略。"
